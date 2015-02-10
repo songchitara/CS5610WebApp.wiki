@@ -7,7 +7,7 @@ This week I experimented on the jQuery and jQueryUI.
     </tr>
     <tr>
         <td style="text-align:center">1</td>
-        <td><a href="../experiments/week1/0-html5-semantic.html" target="_blank">HTML5 Semantic Elements</a></td>
+        <td><a href="http://net4.ccs.neu.edu/home/songchi/experiments/week3/1-jquery-responsive-table.html" target="_blank">jQuery Responsive Tables</a></td>
     </tr>
     <tr>
         <td style="text-align:center">2</td>
