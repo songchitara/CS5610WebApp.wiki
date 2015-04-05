@@ -1,4 +1,4 @@
-<h3>Week-6 Blog</h3>
+<h1>Week-6 Blog</h1>
 
 <p>
     This week I experimented on NodeJS and OpenShift.
