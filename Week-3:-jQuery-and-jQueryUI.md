@@ -1,6 +1,11 @@
-This week I experimented on the jQuery and jQueryUI. 
+<h3>Week-3 Blog</h3>
 
-<table >
+<p>
+    This week I experimented on the jQuery and jQueryUI.
+</p>
+
+
+<table>
     <tr>
         <th>#</th>
         <th>Title</th>
@@ -26,3 +31,41 @@ This week I experimented on the jQuery and jQueryUI.
         <td><a href="http://net4.ccs.neu.edu/home/songchi/experiments/week3/5-jquery-canvas.html" target="_blank">jQuery Canvas Charts</a></td>
     </tr>
 </table>
+
+<h4>
+    jQuery Responsive Tables
+</h4>
+<p>
+    In this exmperiment, I will use jQuery mobile to implement responsive tables.
+</p>
+
+<h4>
+    jQuery UI Responsive Tabs
+</h4>
+<p>
+    jQuery UI tabs are very good to use, however, I found that once the screen width reduces, the tabs will not remain their original posistions. So in this experiment, 
+    I will implement responsive design between tabs and accordion to solve the problem.
+</p>
+
+<h4>
+    jQuery UI Paragraphs to Tabs
+</h4>
+<p>
+    Sometimes, the tabs view are more nifty than the pure paragraphs view. 
+    In this experiement, I will use jQuery to transfer the paragraphs view to tabs view.
+</p>
+
+<h4>
+    jQuery DataTables
+</h4>
+<p>
+    The jQuery DataTables are very powerful and easy to use. In this experiment, I'll try it.
+</p>
+
+<h4>
+    jQuery Canvas Charts
+</h4>
+<p>
+    Combining jQuery and HTML5 Canvas can producing very fancy charts. In this experiment, I will be experimenting on the 
+    jQuery canvas, creating nice pie chart and bar animation chart.
+</p>
