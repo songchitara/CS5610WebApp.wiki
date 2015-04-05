@@ -1,4 +1,4 @@
-<h3>Week-5 Blog</h3>
+<h1>Week-5 Blog</h1>
 
 <p>
 This week I experimented on the AngularJS
